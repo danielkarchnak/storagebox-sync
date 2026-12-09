@@ -6,7 +6,7 @@ Připojí Hetzner Storage Box (nebo jiný SFTP server) jako disk ve Windows nebo
 
 | Systém | Verze | Soubor |
 |---|---|---|
-| Windows 10/11 (64bit) | 1.3.0 | [StorageBoxSync-Setup-1.3.0-x64.exe](https://github.com/danielkarchnak/storagebox-sync/releases/download/windows-v1.3.0/StorageBoxSync-Setup-1.3.0-x64.exe) |
+| Windows 10/11 (64bit) | 1.3.1 | [StorageBoxSync-Setup-1.3.1-x64.exe](https://github.com/danielkarchnak/storagebox-sync/releases/download/windows-v1.3.1/StorageBoxSync-Setup-1.3.1-x64.exe) |
 | macOS 14 a novější (Apple Silicon i Intel) | 1.2.0 | [StorageBoxSync-1.2.0.dmg](https://github.com/danielkarchnak/storagebox-sync/releases/download/mac-v1.2.0/StorageBoxSync-1.2.0.dmg) |
 
 Starší verze a seznam změn jsou v [Releases](https://github.com/danielkarchnak/storagebox-sync/releases).
